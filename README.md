@@ -20,17 +20,37 @@ Backend & AI engineer in Karachi, Pakistan. 4.5+ years building Python backends,
 
 ## Tech stack
 
-| | |
-|---|---|
-| **AI / LLM** | LangGraph · RAG · FAISS · ChromaDB · OpenAI embeddings · prompt engineering · LLM response evaluation · chatbot development · voice recognition integration |
-| **Backend** | Python · FastAPI · Django & Django REST Framework · Celery · SQLAlchemy · Node.js · Express.js · REST APIs · WebSockets · Redis Pub/Sub · RabbitMQ |
-| **Frontend** | React · TypeScript · Angular · JavaScript · HTML5 · CSS3 · Tailwind CSS · Vite · Next.js |
-| **Databases** | PostgreSQL · MySQL · MongoDB · Redis · Firebase · AWS S3 |
-| **Cloud & DevOps** | AWS (S3, SES) · Docker · Nginx · GitHub Actions CI/CD · Git |
-| **Integrations** | Firebase (OTP auth) · Twilio (SMS/OTP) · Mandrill (email) · AWS SES · Checkout (payments) |
-| **Testing & tools** | pytest · Jira |
-| **Also** | Go (sandboxd) · Shopify / Liquid (my own store theme) |
-| **Exploring** | Kubernetes · Terraform · Prometheus · OpenTelemetry · gVisor / Firecracker sandboxing |
+**Backend**<br>
+<img src="https://skillicons.dev/icons?i=py,fastapi,django,nodejs,express,rabbitmq&perline=10" alt="py,fastapi,django,nodejs,express,rabbitmq" /><br>
+<sub>Django REST Framework · Celery · SQLAlchemy · REST APIs · WebSockets · Redis Pub/Sub</sub>
+
+**AI / LLM**<br>
+<sub>LangGraph · RAG · FAISS · ChromaDB · OpenAI embeddings · prompt engineering · LLM response evaluation · chatbot development · voice recognition integration</sub>
+
+**Frontend**<br>
+<img src="https://skillicons.dev/icons?i=react,ts,angular,js,html,css,tailwind,vite,nextjs&perline=10" alt="react,ts,angular,js,html,css,tailwind,vite,nextjs" />
+
+**Databases**<br>
+<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,firebase&perline=10" alt="postgres,mysql,mongodb,redis,firebase" /><br>
+<sub>AWS S3</sub>
+
+**Cloud & DevOps**<br>
+<img src="https://skillicons.dev/icons?i=aws,docker,nginx,git,githubactions&perline=10" alt="aws,docker,nginx,git,githubactions" /><br>
+<sub>AWS (S3, SES) · CI/CD</sub>
+
+**Integrations**<br>
+<sub>Firebase (OTP auth) · Twilio (SMS/OTP) · Mandrill (email) · AWS SES · Checkout (payments)</sub>
+
+**Testing & tools**<br>
+<sub>pytest · Jira</sub>
+
+**Also**<br>
+<img src="https://skillicons.dev/icons?i=go&perline=10" alt="go" /><br>
+<sub>Shopify / Liquid (my own store theme)</sub>
+
+**Exploring**<br>
+<img src="https://skillicons.dev/icons?i=kubernetes,terraform,prometheus&perline=10" alt="kubernetes,terraform,prometheus" /><br>
+<sub>OpenTelemetry · gVisor / Firecracker sandboxing</sub>
 
 ## Currently
 
