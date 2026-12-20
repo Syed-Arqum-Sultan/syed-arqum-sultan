@@ -21,10 +21,11 @@ Backend & AI engineer in Karachi, Pakistan. 4.5+ years building Python backends,
 ## Tech stack
 
 **Backend**<br>
-<img src="https://skillicons.dev/icons?i=py,fastapi,django,nodejs,express,rabbitmq&perline=10" alt="py,fastapi,django,nodejs,express,rabbitmq" /><br>
-<sub>Django REST Framework · Celery · SQLAlchemy · REST APIs · WebSockets · Redis Pub/Sub</sub>
+<img src="https://skillicons.dev/icons?i=py,fastapi,django,nodejs,express,rabbitmq&perline=10" alt="py,fastapi,django,nodejs,express,rabbitmq" />&nbsp;<img src="icons/celery.svg" width="48" height="48" alt="Celery" title="Celery" />&nbsp;<img src="icons/sqlalchemy.svg" width="48" height="48" alt="SQLAlchemy" title="SQLAlchemy" /><br>
+<sub>Django REST Framework · REST APIs · WebSockets · Redis Pub/Sub</sub>
 
 **AI / LLM**<br>
+<img src="icons/langgraph.svg" width="48" height="48" alt="LangGraph" title="LangGraph" /><br>
 <sub>LangGraph · RAG · FAISS · ChromaDB · OpenAI embeddings · prompt engineering · LLM response evaluation · chatbot development · voice recognition integration</sub>
 
 **Frontend**<br>
@@ -42,15 +43,17 @@ Backend & AI engineer in Karachi, Pakistan. 4.5+ years building Python backends,
 <sub>Firebase (OTP auth) · Twilio (SMS/OTP) · Mandrill (email) · AWS SES · Checkout (payments)</sub>
 
 **Testing & tools**<br>
-<sub>pytest · Jira</sub>
+<img src="icons/pytest.svg" width="48" height="48" alt="pytest" title="pytest" />&nbsp;<img src="icons/jira.svg" width="48" height="48" alt="Jira" title="Jira" />
 
 **Also**<br>
 <img src="https://skillicons.dev/icons?i=go&perline=10" alt="go" /><br>
-<sub>Shopify / Liquid (my own store theme)</sub>
+<img src="icons/shopify.svg" width="48" height="48" alt="Shopify" title="Shopify" /><br>
+<sub>Liquid (my own Shopify store theme)</sub>
 
 **Exploring**<br>
 <img src="https://skillicons.dev/icons?i=kubernetes,terraform,prometheus&perline=10" alt="kubernetes,terraform,prometheus" /><br>
-<sub>OpenTelemetry · gVisor / Firecracker sandboxing</sub>
+<img src="icons/opentelemetry.svg" width="48" height="48" alt="OpenTelemetry" title="OpenTelemetry" /><br>
+<sub>gVisor / Firecracker sandboxing</sub>
 
 ## Currently
 
