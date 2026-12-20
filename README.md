@@ -18,12 +18,19 @@ Backend & AI engineer in Karachi, Pakistan. 4.5+ years building Python backends,
 | [**ScaleEats**](https://github.com/syed-arqum-sultan/backendscalesystems) | Food-delivery backend built as a modular monolith, with idempotent orders, a transactional outbox, payment webhooks and delivery dispatch. | Django, DRF, Postgres, Redis, Celery, RabbitMQ |
 | [**Portfolio**](https://portfolio-syed-arqum-sultan.vercel.app) | My personal site. | React, TypeScript, Vite, Tailwind |
 
-## Toolbox
+## Tech stack
 
-**AI:** LangGraph · RAG (FAISS, ChromaDB) · OpenAI embeddings · prompt engineering · LLM evaluation
-**Backend:** Python · FastAPI · Django / DRF · PostgreSQL · Redis · Celery · RabbitMQ
-**Infra:** Docker · Kubernetes · Nginx · Prometheus · GitHub Actions
-**Also:** Go · TypeScript / React
+| | |
+|---|---|
+| **AI / LLM** | LangGraph · RAG · FAISS · ChromaDB · OpenAI embeddings · prompt engineering · LLM response evaluation · chatbot development · voice recognition integration |
+| **Backend** | Python · FastAPI · Django & Django REST Framework · Celery · SQLAlchemy · Node.js · Express.js · REST APIs · WebSockets · Redis Pub/Sub · RabbitMQ |
+| **Frontend** | React · TypeScript · Angular · JavaScript · HTML5 · CSS3 · Tailwind CSS · Vite · Next.js |
+| **Databases** | PostgreSQL · MySQL · MongoDB · Redis · Firebase · AWS S3 |
+| **Cloud & DevOps** | AWS (S3, SES) · Docker · Nginx · GitHub Actions CI/CD · Git |
+| **Integrations** | Firebase (OTP auth) · Twilio (SMS/OTP) · Mandrill (email) · AWS SES · Checkout (payments) |
+| **Testing & tools** | pytest · Jira |
+| **Also** | Go (sandboxd) · Shopify / Liquid (my own store theme) |
+| **Exploring** | Kubernetes · Terraform · Prometheus · OpenTelemetry · gVisor / Firecracker sandboxing |
 
 ## Currently
 
