@@ -16,7 +16,7 @@ Backend & AI engineer in Karachi, Pakistan. 4.5+ years building Python backends,
 |---|---|---|
 | [**sandboxd**](https://github.com/syed-arqum-sultan/sandboxd) | Self-hosted service that runs untrusted code from AI agents in isolated sandboxes over a JSON HTTP API. Early (v0.0.x): the Docker backend is next on the roadmap. | Go |
 | [**ScaleEats**](https://github.com/syed-arqum-sultan/backendscalesystems) | Food-delivery backend built as a modular monolith, with idempotent orders, a transactional outbox, payment webhooks and delivery dispatch. | Django, DRF, Postgres, Redis, Celery, RabbitMQ |
-| [**Portfolio**](https://portfolio-psi-bay-jbtld4nfz9.vercel.app) | My personal site. | React, TypeScript, Vite, Tailwind |
+| [**Portfolio**](https://portfolio-syed-arqum-sultan.vercel.app) | My personal site. | React, TypeScript, Vite, Tailwind |
 
 ## Toolbox
 
@@ -30,4 +30,4 @@ Backend & AI engineer in Karachi, Pakistan. 4.5+ years building Python backends,
 - Building out `sandboxd` (Docker backend with enforced limits is the next milestone)
 - Open to AI engineer and backend roles in Pakistan and Saudi Arabia
 
-🌐 [Portfolio](https://portfolio-psi-bay-jbtld4nfz9.vercel.app)
+🌐 [Portfolio](https://portfolio-syed-arqum-sultan.vercel.app)
